@@ -10,7 +10,7 @@ Busco meu primeiro estágio ou vaga júnior.
 
 ## Projetos
 - **[telegram-downloader](https://github.com/bernardokrauz-ctrl/telegram-downloader)**: app local em Python para baixar mídias de canais do Telegram, com fila de downloads e retomada de onde parou.
-- **[vistoria-setores](https://github.com/bernardokrauz-ctrl/vistorias-setores)**: app web instalável no celular para registrar vistorias por setor, com fotos e geração de ordens de serviço. Nasceu de uma necessidade real do meu trabalho.
+- **[vistoria-setores](https://github.com/bernardokrauz-ctrl/vistoria-setores)**: app web instalável no celular para registrar vistorias por setor, com fotos e geração de ordens de serviço. Nasceu de uma necessidade real do meu trabalho.
 
 ## Como uso IA
 Desenvolvo meus projetos com apoio de IA e faço questão de entender cada parte do código: divido em commits, testo e consigo explicar as decisões.
